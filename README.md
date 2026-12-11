@@ -48,6 +48,9 @@ https://drive.google.com/drive/folders/1ZZFvQSBt94pn0aPVDpRda1lwEQUw3Pfp?usp=dri
 - `for` loop – Iterates through the marks.
 - `if-else` – Checks pass and fail conditions.
 
+## Output screenshot
+<img width="1321" height="615" alt="image" src="https://github.com/user-attachments/assets/f3203902-e5cd-49fd-90c5-81cbf1f91dc2" />
+
 ## 👩‍💻 Author
 **Prachi Kukadiya**
 
